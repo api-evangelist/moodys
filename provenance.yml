@@ -161,12 +161,33 @@ artifacts:
   finops/moodys-finops.yml:
     method: derived
     evidence: declared in the artifact
+  hosts/moodys-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
+  integrations/_index.yml:
+    method: generated
+    evidence: carries an API Evangelist house phrase
+  integrations/moodys-integration-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
   json-ld/moodys-context.jsonld:
     method: unknown
     evidence: no authorship recorded
   json-ld/moodys-data-buffet-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/moodys-aliased-scenario-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-api-response-ienumerable-series-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-checkpoint-payload-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-contributor-schema.json:
+    method: derived
+    evidence: declared in the artifact
   json-schema/moodys-data-buffet-access-token-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -218,6 +239,42 @@ artifacts:
   json-schema/moodys-data-buffet-vintage-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/moodys-file-type-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-frequency-info-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-interpolation-payload-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-muni-info-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-project-info-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-scenario-info-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-scenario-search-options-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-scenario-transfer-options-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-series-save-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-series-search-options-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-series-vintage-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/moodys-solve-payload-schema.json:
+    method: derived
+    evidence: declared in the artifact
   json-schema/moodys-time-series-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -272,13 +329,85 @@ artifacts:
   json-structure/moodys-data-buffet-vintage-structure.json:
     method: unknown
     evidence: no authorship recorded
+  kin/checks-2026-10-11T110117.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-12T062655.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-12T080032.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-12T204651.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-12T221936.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-13T214537.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-14T064754.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-14T210656.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-14T225847.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-15T211329.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-15T230249.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-16T210549.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-16T225339.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-17T211151.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-17T233623.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-18T205255.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-18T231945.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-19T165737.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-19T193153.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-20T205903.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-20T232958.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-21T211425.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-21T233935.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-09-22T213221.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -345,6 +474,12 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/moodys-lifecycle.yml:
@@ -538,6 +673,9 @@ artifacts:
   packages/moodys-packages.yml:
     method: searched
     evidence: declared in the artifact
+  patterns/moodys-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/moodys-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -586,7 +724,13 @@ artifacts:
   rate-limits/moodys-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
+  regulatory/moodys-regulatory-posture.yml:
+    method: unknown
+    evidence: no authorship recorded
   rules/moodys-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/moodys-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/moodys-spectral-rules.yml:
@@ -631,9 +775,15 @@ artifacts:
   terms/moodys-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
+  vendors/moodys-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
   vocabulary/moodys-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
+  vocabulary/moodys-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
   well-known/moodys-well-known.yml:
     method: searched
     evidence: declared in the artifact

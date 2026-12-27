@@ -1,10 +1,229 @@
 aid: moodys
+
 url: https://github.com/api-search/moodys/apis.yml
+
 x-api-posture: partner-gated
+
 x-api-posture-basis: observed
+
 x-docs-platform: readme
+
 x-docs-platform-confidence: high
+
 x-docs-platform-checked: 2026-10-04
+
+name: Moody's
+
+tags:
+- Climate Risk
+- Compliance
+- Credit Risk
+- Economic Data
+- Entity Verification
+- Financial Analytics
+- Insurance
+- KYC
+- Risk Management
+- Screening
+
+kind: contract
+
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+
+accessModel:
+  pricing: freemium
+  onboarding: self-serve
+  trial: false
+  try_now: false
+  public: false
+  gated: partner
+  gated_source:
+  - x-api-posture
+  label: Freemium · Self-serve signup
+  confidence: high
+  try_now_blocked_by: 'gated: partner'
+  source:
+  - plans
+  - authentication
+  - security
+  - sandbox
+  generated: '2026-12-04'
+  method: derived
+
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/moodys.png
+
+access: 3rd-Party
+
+created: '2024-09-25T00:00:00.000Z'
+
+modified: '2026-07-25'
+
+position: Consuming
+
+description: Moody's provides a comprehensive suite of APIs spanning KYC compliance, economic data and forecasting, credit risk analytics, insurance
+  and catastrophe modeling, climate risk, commercial real estate, and news aggregation. With evolving regulatory pressures and increasingly complex
+  risk landscapes, Moody's technology, data, and analytical capabilities power industry-leading solutions across financial services, insurance,
+  and risk management.
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
+specificationVersion: '0.23'
+
+common:
+- type: Website
+  url: https://www.moodys.com
+- type: Spectral
+  url: rules/moodys-spectral-rules.yml
+- type: Spectral
+  url: rules/moodys-rules.yml
+- type: Spectral
+  url: rules/moodys-jsonschema-spectral-rules.yml
+- type: JSONLD
+  url: json-ld/moodys-data-buffet-context.jsonld
+- type: Vocabulary
+  url: vocabulary/moodys-vocabulary.yml
+- type: X-Hosts
+  url: hosts/moodys-hosts.yml
+- type: X-Vendors
+  url: vendors/moodys-vendors.yml
+- type: X-CapabilityMap
+  url: capabilities/moodys-capability-edges.yml
+  name: Moody's Business Capability Map
+- type: Plans
+  url: plans/moodys-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/moodys-rate-limits.yml
+- type: FinOps
+  url: finops/moodys-finops.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/moodys/overview
+- type: AgenticAccess
+  url: agentic-access/moodys-agentic-access.yml
+- type: DomainSecurity
+  url: security/moodys-domain-security.yml
+- type: Authentication
+  url: authentication/moodys-authentication.yml
+- type: Packages
+  url: packages/moodys-packages.yml
+- type: SDKs
+  url: packages/moodys-packages.yml
+- type: CLI
+  url: cli/moodys-cli.yml
+- type: WellKnown
+  url: well-known/moodys-well-known.yml
+- type: X-MCPServerCandidate
+  url: mcp/moodys-mcp.yml
+  note: 'Renamed from MCPServer 2026-09-03 (roadmap#247): the manifest self-describes as status: candidate — a tool list derived from the published
+    API contracts, not an existing server. The scorer already read the manifest and reported mcp_server correctly; the MCPServer type was crediting
+    the artifact-type surfaces with a server that does not exist.'
+- type: Conformance
+  url: conformance/moodys-conformance.yml
+- type: ErrorCatalog
+  url: errors/moodys-problem-types.yml
+- type: Lifecycle
+  url: lifecycle/moodys-lifecycle.yml
+- type: Conventions
+  url: conventions/moodys-conventions.yml
+- type: DataModel
+  url: data-model/moodys-data-model.yml
+- type: Sandbox
+  url: sandbox/moodys-sandbox.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: Webhooks
+  url: https://www.kompany.com/kycapi/docs/guides/guides/working-with-endpoints/working-with-webhooks
+- type: TermsOfService
+  url: https://www.moodys.com/termsofuseinfo.aspx
+- type: PrivacyPolicy
+  url: https://www.moodys.com/privatepolicy.aspx
+- url: https://www.kompany.com/
+  type: Portal
+- url: https://www.kompany.com/kycapi/dashboard/plans
+  type: Plans
+- url: https://www.kompany.com/kycapi/docs/quick-start
+  type: GettingStarted
+- url: https://www.kompany.com/kycapi/console
+  type: Console
+- url: https://www.kompany.com/kycapi/community/developer-news
+  type: Blog
+- url: https://www.kompany.com/kycapi/docs/guides/guides/get-started
+  type: GettingStarted
+- url: https://www.kompany.com/kycapi/docs/guides/guides/get-started/sandbox-overview
+  type: Sandbox
+- url: https://www.kompany.com/kycapi/docs/guides/guides/use-cases
+  type: UseCases
+- url: https://www.kompany.com/kycapi/docs/resources
+  type: Resources
+- type: Features
+  data:
+  - 'Moody''s: API access via partner / B2B contracts only'
+  - No public API pricing published — contact enterprise sales
+  - Moody's Analytics APIs (Ratings, Risk, Economics) are enterprise data subscriptions priced per data product.
+  sources:
+  - https://developer.moodys.com/
+  updated: '2026-05-04'
+- type: UseCases
+  data:
+  - name: Credit Risk Assessment
+    description: Evaluate counterparty credit risk using EDF-X probability of default and loss given default models.
+  - name: Regulatory Stress Testing
+    description: Generate stress scenarios for DFAST, CCAR, and EBA regulatory compliance testing.
+  - name: Commercial Lending
+    description: Automate financial spreading and credit analysis workflows for commercial loan underwriting.
+  - name: Catastrophe Modeling
+    description: Model insurance portfolio risk exposure using catastrophe models and location intelligence.
+- type: Integrations
+  data:
+  - name: Orbis Database
+    description: Integration with the Orbis database covering 400 million companies for credit risk analysis.
+  - name: Intelligent Risk Platform
+    description: Platform integration for catastrophe modeling, underwriting, and reinsurance workflows.
+  - name: News Sources
+    description: Integration with 24,000+ news sources for real-time media monitoring and sentiment analysis.
+- url: https://www.kompany.com/kycapi/connections
+  type: Integrations
+- url: https://kycapi-status.kompany.com/
+  type: StatusPage
+- url: https://hub.moodysanalytics.com/
+  type: Portal
+- url: https://hub.moodysanalytics.com/products
+  type: Documentation
+- url: https://hub.moodysanalytics.com/gettingstarted
+  type: GettingStarted
+- url: https://hub.moodysanalytics.com/contact
+  type: Contact
+- url: https://developer.rms.com/
+  type: Portal
+- url: https://www.economy.com/products/tools/api
+  type: Documentation
+- url: https://github.com/moodysanalytics
+  type: GitHubOrganization
+- url: https://www.rms.com/developer-resources
+  type: Resources
+- type: UsageTerms
+  url: terms/moodys-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/moodys-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/moodys-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/moodys-ai-preferences.yml
+- type: DataLicense
+  url: data-license/moodys-data-license.yml
+
 apis:
 - aid: moodys:data-buffet-api
   name: Moody's Data Buffet API
@@ -29,17 +248,7 @@ apis:
     type: APIReference
   - url: https://github.com/moodysanalytics/databuffet-api-codesamples
     type: GitHubOrganization
-  - url: openapi/moodys-series-api-openapi.yml
-    type: OpenAPI
-  - url: openapi/moodys-baskets-api-openapi.yml
-    type: OpenAPI
-  - url: openapi/moodys-orders-api-openapi.yml
-    type: OpenAPI
-  - url: openapi/moodys-search-api-openapi.yml
-    type: OpenAPI
   - url: openapi/moodys-reference-api-openapi.yml
-    type: OpenAPI
-  - url: openapi/moodys-health-api-openapi.yml
     type: OpenAPI
   - url: overlays/moodys-series-api-overlay.yaml
     type: Overlay
@@ -304,16 +513,8 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-dataseries-api-openapi.yml
-- aid: moodys:moodys-forecast-api
-  name: Moody's Forecast API
-  description: The Forecast API from Moody's — 2 operation(s) for forecast.
-  humanURL: https://www.economy.com/products/tools/data-buffet
-  baseURL: https://api.economy.com
-  tags:
-  - Forecast
-  properties:
-  - type: OpenAPI
-    url: openapi/moodys-forecast-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-series-save-schema.json
 - aid: moodys:moodys-interpolation-api
   name: Moody's Interpolation API
   description: The Interpolation API from Moody's — 1 operation(s) for interpolation.
@@ -324,6 +525,8 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-interpolation-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-interpolation-payload-schema.json
 - aid: moodys:moodys-order-api
   name: Moody's Order API
   description: The Order API from Moody's — 2 operation(s) for order.
@@ -344,6 +547,12 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-project-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-aliased-scenario-schema.json
+  - type: JSONSchema
+    url: json-schema/moodys-project-info-schema.json
+  - type: JSONSchema
+    url: json-schema/moodys-contributor-schema.json
 - aid: moodys:moodys-scenario-api
   name: Moody's Scenario API
   description: The Scenario API from Moody's — 7 operation(s) for scenario.
@@ -354,16 +563,28 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-scenario-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-scenario-info-schema.json
+  - type: JSONSchema
+    url: json-schema/moodys-solve-payload-schema.json
+  - type: JSONSchema
+    url: json-schema/moodys-scenario-transfer-options-schema.json
+  - type: JSONSchema
+    url: json-schema/moodys-checkpoint-payload-schema.json
 - aid: moodys:moodys-seriessearch-api
   name: Moody's Series Search API
   description: The SeriesSearch API from Moody's — 2 operation(s) for seriessearch.
   humanURL: https://www.economy.com/products/tools/data-buffet
   baseURL: https://api.economy.com
   tags:
+  - Series Search
+  tags_raw:
   - SeriesSearch
   properties:
   - type: OpenAPI
     url: openapi/moodys-seriessearch-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-series-search-options-schema.json
 - aid: moodys:moodys-universe-api
   name: Moody's Universe API
   description: The Universe API from Moody's — 8 operation(s) for universe.
@@ -374,6 +595,8 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-universe-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-scenario-search-options-schema.json
 - aid: moodys:moodys-vin-api
   name: Moody's Vin API
   description: The Vin API from Moody's — 1 operation(s) for vin.
@@ -396,16 +619,22 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-frequency-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-frequency-info-schema.json
 - aid: moodys:moodys-multiseries-api
   name: Moody's Multi Series API
   description: The MultiSeries API from Moody's — 1 operation(s) for multiseries.
   humanURL: https://www.economy.com/products/tools/data-buffet
   baseURL: https://api.economy.com
   tags:
+  - Multi Series
+  tags_raw:
   - MultiSeries
   properties:
   - type: OpenAPI
     url: openapi/moodys-multiseries-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-api-response-ienumerable-series-schema.json
 - aid: moodys:moodys-vintage-api
   name: Moody's Vintage API
   description: The Vintage API from Moody's — 1 operation(s) for vintage.
@@ -416,219 +645,108 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/moodys-vintage-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-series-vintage-schema.json
+- aid: moodys:moodys-baskets-api
+  name: Moody's Baskets API
+  description: Operations for creating and managing collections of series requests
+  humanURL: https://www.economy.com/products/tools/data-buffet
+  baseURL: https://api.economy.com/data/v1
+  tags:
+  - Baskets
+  properties:
+  - type: OpenAPI
+    url: openapi/moodys-baskets-api-openapi.yml
 - aid: moodys:moodys-file-types-api
   name: Moody's File Types API
-  description: The File Types API from Moody's — 1 operation(s) for file types.
+  description: The File Types API from Moody's, for file types.
   humanURL: https://www.economy.com/products/tools/data-buffet
-  baseURL: https://api.economy.com
+  baseURL: https://api.economy.com/data/v1
   tags:
   - File Types
   properties:
   - type: OpenAPI
     url: openapi/moodys-file-types-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-file-type-schema.json
+- aid: moodys:moodys-forecast-api
+  name: Moody's Forecast API
+  description: The Forecast API from Moody's, for forecast.
+  humanURL: https://www.economy.com/products/tools/data-buffet
+  baseURL: https://api.economy.com/autocycle/v1
+  tags:
+  - Forecast
+  properties:
+  - type: OpenAPI
+    url: openapi/moodys-forecast-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/moodys-muni-info-schema.json
+- aid: moodys:moodys-health-api
+  name: Moody's Health API
+  description: Service health monitoring
+  humanURL: https://www.economy.com/products/tools/data-buffet
+  baseURL: https://api.economy.com/data/v1
+  tags:
+  - Health
+  properties:
+  - type: OpenAPI
+    url: openapi/moodys-health-api-openapi.yml
 - aid: moodys:moodys-health-check-api
   name: Moody's Health Check API
-  description: The Health Check API from Moody's — 1 operation(s) for health check.
+  description: The Health Check API from Moody's, for health check.
   humanURL: https://www.economy.com/products/tools/data-buffet
-  baseURL: https://api.economy.com
+  baseURL: https://api.economy.com/autocycle/v1
   tags:
   - Health Check
   properties:
   - type: OpenAPI
     url: openapi/moodys-health-check-api-openapi.yml
-name: Moody's
-tags:
-  - Climate Risk
-  - Compliance
-  - Credit Risk
-  - Economic Data
-  - Entity Verification
-  - Financial Analytics
-  - Insurance
-  - KYC
-  - Risk Management
-  - Screening
+- aid: moodys:moodys-orders-api
+  name: Moody's Orders API
+  description: Operations for managing data generation orders from baskets
+  humanURL: https://www.economy.com/products/tools/data-buffet
+  baseURL: https://api.economy.com/data/v1
+  tags:
+  - Order
+  tags_raw:
+  - Orders
+  properties:
+  - type: OpenAPI
+    url: openapi/moodys-orders-api-openapi.yml
+- aid: moodys:moodys-search-api
+  name: Moody's Search API
+  description: Operations for searching available datasets and series
+  humanURL: https://www.economy.com/products/tools/data-buffet
+  baseURL: https://api.economy.com/data/v1
+  tags:
+  - Search
+  properties:
+  - type: OpenAPI
+    url: openapi/moodys-search-api-openapi.yml
+- aid: moodys:moodys-series-api
+  name: Moody's Series API
+  description: Operations for retrieving individual and multi-series time series data
+  humanURL: https://www.economy.com/products/tools/data-buffet
+  baseURL: https://api.economy.com/data/v1
+  tags:
+  - Series
+  properties:
+  - type: OpenAPI
+    url: openapi/moodys-series-api-openapi.yml
 tags_raw:
-  - Climate Risk
-  - Compliance
-  - Credit Risk
-  - Economic Data
-  - Entity Verification
-  - Financial Analytics
-  - Insurance
-  - KYC
-  - Risk
-  - Screening
-kind: contract
-deliveryModel:
-  model: saas
-  open_source: false
-  commercial: true
-  callable_host: true
-  label: Hosted service · you call their endpoint
-  confidence: high
-  source:
-  - openapi
-  - pricing
-  generated: '2026-08-28'
-  method: derived
-accessModel:
-  pricing: freemium
-  onboarding: self-serve
-  trial: false
-  try_now: false
-  public: false
-  gated: partner
-  gated_source:
-  - x-api-posture
-  label: Freemium · Self-serve signup
-  confidence: high
-  try_now_blocked_by: 'gated: partner'
-  source:
-  - plans
-  - authentication
-  - security
-  - sandbox
-  generated: '2026-11-20'
-  method: derived
-image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/moodys.png
-access: 3rd-Party
-common:
-  - type: CapabilityMap
-    url: capabilities/moodys-capability-edges.yml
-    name: Moody's Business Capability Map
-  - type: Plans
-    url: plans/moodys-plans-pricing.yml
-  - type: RateLimits
-    url: rate-limits/moodys-rate-limits.yml
-  - type: FinOps
-    url: finops/moodys-finops.yml
-  - type: PostmanWorkspace
-    url: https://www.postman.com/kinlaneapi/moodys/overview
-  - type: AgenticAccess
-    url: agentic-access/moodys-agentic-access.yml
-  - type: DomainSecurity
-    url: security/moodys-domain-security.yml
-  - type: Authentication
-    url: authentication/moodys-authentication.yml
-  - type: OAuthScopes
-    url: scopes/moodys-scopes.yml
-  - type: Packages
-    url: packages/moodys-packages.yml
-  - type: SDKs
-    url: packages/moodys-packages.yml
-  - type: CLI
-    url: cli/moodys-cli.yml
-  - type: WellKnown
-    url: well-known/moodys-well-known.yml
-  - type: X-MCPServerCandidate
-    url: mcp/moodys-mcp.yml
-    note: 'Renamed from MCPServer 2026-09-03 (roadmap#247): the manifest self-describes as status: candidate — a tool list derived from the published API contracts, not an existing server. The scorer already read the manifest and reported mcp_server correctly; the MCPServer type was crediting the artifact-type surfaces with a server that does not exist.'
-  - type: LLMsTxt
-    url: llms/moodys-llms.txt
-  - type: Conformance
-    url: conformance/moodys-conformance.yml
-  - type: ErrorCatalog
-    url: errors/moodys-problem-types.yml
-  - type: Lifecycle
-    url: lifecycle/moodys-lifecycle.yml
-  - type: Conventions
-    url: conventions/moodys-conventions.yml
-  - type: DataModel
-    url: data-model/moodys-data-model.yml
-  - type: Sandbox
-    url: sandbox/moodys-sandbox.yml
-  - type: AgentSkill
-    url: skills/_index.yml
-  - type: Webhooks
-    url: https://www.kompany.com/kycapi/docs/guides/guides/working-with-endpoints/working-with-webhooks
-  - type: TermsOfService
-    url: https://www.moodys.com/termsofuseinfo.aspx
-  - type: PrivacyPolicy
-    url: https://www.moodys.com/privatepolicy.aspx
-  - url: https://www.kompany.com/
-    type: Portal
-  - url: https://www.kompany.com/kycapi/dashboard/plans
-    type: Plans
-  - url: https://www.kompany.com/kycapi/docs/quick-start
-    type: GettingStarted
-  - url: https://www.kompany.com/kycapi/console
-    type: Console
-  - url: https://www.kompany.com/kycapi/community/developer-news
-    type: Blog
-  - url: https://www.kompany.com/kycapi/docs/guides/guides/get-started
-    type: GettingStarted
-  - url: https://www.kompany.com/kycapi/docs/guides/guides/get-started/sandbox-overview
-    type: Sandbox
-  - url: https://www.kompany.com/kycapi/docs/guides/guides/use-cases
-    type: UseCases
-  - url: https://www.kompany.com/kycapi/docs/resources
-    type: Resources
-  - type: Features
-    data:
-      - 'Moody''s: API access via partner / B2B contracts only'
-      - No public API pricing published — contact enterprise sales
-      - Moody's Analytics APIs (Ratings, Risk, Economics) are enterprise data subscriptions priced per data product.
-    sources:
-      - https://developer.moodys.com/
-    updated: '2026-05-04'
-  - type: UseCases
-    data:
-      - name: Credit Risk Assessment
-        description: Evaluate counterparty credit risk using EDF-X probability of default and loss given default models.
-      - name: Regulatory Stress Testing
-        description: Generate stress scenarios for DFAST, CCAR, and EBA regulatory compliance testing.
-      - name: Commercial Lending
-        description: Automate financial spreading and credit analysis workflows for commercial loan underwriting.
-      - name: Catastrophe Modeling
-        description: Model insurance portfolio risk exposure using catastrophe models and location intelligence.
-  - type: Integrations
-    data:
-      - name: Orbis Database
-        description: Integration with the Orbis database covering 400 million companies for credit risk analysis.
-      - name: Intelligent Risk Platform
-        description: Platform integration for catastrophe modeling, underwriting, and reinsurance workflows.
-      - name: News Sources
-        description: Integration with 24,000+ news sources for real-time media monitoring and sentiment analysis.
-  - url: https://www.kompany.com/kycapi/connections
-    type: Integrations
-  - url: https://kycapi-status.kompany.com/
-    type: StatusPage
-  - url: https://hub.moodysanalytics.com/
-    type: Portal
-  - url: https://hub.moodysanalytics.com/products
-    type: Documentation
-  - url: https://hub.moodysanalytics.com/gettingstarted
-    type: GettingStarted
-  - url: https://hub.moodysanalytics.com/contact
-    type: Contact
-  - url: https://developer.rms.com/
-    type: Portal
-  - url: https://www.economy.com/products/tools/api
-    type: Documentation
-  - url: https://github.com/moodysanalytics
-    type: GitHubOrganization
-  - url: https://www.rms.com/developer-resources
-    type: Resources
-  - type: UsageTerms
-    url: terms/moodys-terms-of-service.yml
-  - type: DataProcessing
-    url: privacy/moodys-privacy-policy.yml
-  - type: Eligibility
-    url: eligibility/moodys-eligibility.yml
-  - type: AIPreferences
-    url: ai-preferences/moodys-ai-preferences.yml
-  - type: DataLicense
-    url: data-license/moodys-data-license.yml
-created: '2024-09-25T00:00:00.000Z'
-modified: '2026-07-25'
-position: Consuming
-description: >-
-  Moody's provides a comprehensive suite of APIs spanning KYC compliance, economic data and forecasting, credit risk
-  analytics, insurance and catastrophe modeling, climate risk, commercial real estate, and news aggregation. With
-  evolving regulatory pressures and increasingly complex risk landscapes, Moody's technology, data, and analytical
-  capabilities power industry-leading solutions across financial services, insurance, and risk management.
-maintainers:
-  - FN: Kin Lane
-    email: kin@apievangelist.com
-specificationVersion: '0.23'
+- Climate Risk
+- Compliance
+- Credit Risk
+- Economic Data
+- Entity Verification
+- Financial Analytics
+- Insurance
+- KYC
+- Risk
+- Screening
+x-enrichment:
+  date: '2026-12-21'
+  status: enriched
+  artifacts_added: 73
+  pass: modular-v1
+  engine: identity=local,contract=local,surfaces=local,docs=local,regulatory=local
